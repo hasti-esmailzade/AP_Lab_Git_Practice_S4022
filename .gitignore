@@ -1,0 +1,6 @@
+.DS_Store
+*.o
+*.obj
+*.dSYM/
+/1/terminal/1
+/2/main
